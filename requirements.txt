@@ -1,0 +1,7 @@
+PySide6
+pandas
+xlsxwriter
+openpyxl
+jdatetime
+pytz
+matplotlib
